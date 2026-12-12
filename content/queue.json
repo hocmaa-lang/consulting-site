@@ -1,66 +1,359 @@
 {
-  "_readme": "Daily blog queue. The routine takes the FIRST item whose slug has no file in content/posts/, writes it, and leaves this file unchanged (done = file exists). Add topics at the end. Keep keywords from real search data.",
+  "_readme": "Daily blog queue. The routine takes the FIRST item whose slug has no file in content/posts/, writes it, and leaves this file unchanged (done = file exists). Add topics at the end. Keep keywords from real search data. Skip any topic whose keyword equals the keyword of an existing post.",
   "topics": [
-    {"slug": "yoetz-iski-mumlatz", "keyword": "יועץ עסקי מומלץ", "category": "ייעוץ עסקי", "angle": "איך מזהים יועץ עסקי מומלץ באמת: סימנים, שאלות לשיחה ראשונה, דגלים אדומים"},
-    {"slug": "yeutz-iski-online", "keyword": "ייעוץ עסקי אונליין", "category": "ייעוץ עסקי", "angle": "ייעוץ עסקי בזום מול פגישה פיזית: מתי כל אחד עובד, איך מתכוננים לפגישה"},
-    {"slug": "yeutz-iski-chinam", "keyword": "ייעוץ עסקי חינם", "category": "ייעוץ עסקי", "angle": "איפה מקבלים ייעוץ עסקי בחינם או מסובסד ומה הגבולות שלו (לבדוק מעוף ומעו\"ף ב-gov.il)"},
-    {"slug": "yoetz-iski-lemaasik", "keyword": "יועץ עסקי לעצמאים", "category": "עסקים קטנים", "angle": "עצמאי ראשון: מתי לקחת יועץ עסקי, ומה לבדוק לפני"},
-    {"slug": "ptichat-esek-shalavim", "keyword": "פתיחת עסק שלב אחר שלב", "category": "עסקים קטנים", "angle": "צ'קליסט מסודר לפתיחת עסק בישראל, עם הפניה לרו\"ח בנושאי מס"},
-    {"slug": "ptichat-esek-online", "keyword": "פתיחת עסק אונליין", "category": "איקומרס ומוצרים", "angle": "פתיחת חנות אונליין: פלטפורמה, מוצר, תשלום, משלוחים, שיווק ראשון"},
-    {"slug": "ma-zeh-yoetz-astrategi", "keyword": "יועץ אסטרטגי", "category": "אסטרטגיה", "angle": "מה עושה יועץ אסטרטגי ובמה הוא שונה מיועץ עסקי"},
-    {"slug": "yeutz-astrategi-leasakim", "keyword": "ייעוץ אסטרטגי לעסקים", "category": "אסטרטגיה", "angle": "תהליך ייעוץ אסטרטגי: אבחון, בחירות, תוכנית 90 יום"},
-    {"slug": "tochnit-iskit-dugma", "keyword": "תוכנית עסקית דוגמה", "category": "אסטרטגיה", "angle": "מבנה תוכנית עסקית עם דוגמה לכל פרק (עסק מוצרים בדוי ומסומן כדוגמה)"},
-    {"slug": "tochnit-iskit-lemashkia", "keyword": "תוכנית עסקית למשקיעים", "category": "יזמות", "angle": "מה משקיע מחפש בתוכנית עסקית ומה מפיל אותה"},
-    {"slug": "tochnit-iskit-lehalvaa", "keyword": "תוכנית עסקית להלוואה", "category": "עסקים קטנים", "angle": "תוכנית עסקית לבנק או להלוואה בערבות מדינה: מה חייב להיות בה (לבדוק תנאים ב-gov.il)"},
-    {"slug": "livui-iski-leasakim-ktanim", "keyword": "ליווי עסקי לעסקים קטנים", "category": "עסקים קטנים", "angle": "איך נראה ליווי עסקי חודשי לעסק קטן ומה מודדים כל חודש"},
-    {"slug": "livui-yazamim", "keyword": "ליווי יזמים", "category": "יזמות", "angle": "ליווי יזמים בשלבים: ולידציה, MVP, השקה, צמיחה"},
-    {"slug": "bdikat-jedvat-raayon", "keyword": "בדיקת היתכנות לרעיון עסקי", "category": "יזמות", "angle": "איך בודקים רעיון לפני שמשקיעים כסף: ביקוש, תחרות, מרווח"},
-    {"slug": "pituach-mutzar-chadash", "keyword": "פיתוח מוצר חדש", "category": "איקומרס ומוצרים", "angle": "שלבי פיתוח מוצר פיזי: אב טיפוס, ספק, דוגמאות, הזמנה ראשונה"},
-    {"slug": "ma-limkor-be-amazon", "keyword": "מה למכור באמזון", "category": "איקומרס ומוצרים", "angle": "איך בוחרים מוצר למכירה באמזון: ביקוש, מרווח, תחרות, החזרות"},
-    {"slug": "mechira-be-amazon-mi-israel", "keyword": "מכירה באמזון מישראל", "category": "איקומרס ומוצרים", "angle": "המדריך לעסק ישראלי שרוצה למכור באמזון: חשבון, FBA, לוגיסטיקה, מסים (הפניה לרו\"ח)"},
-    {"slug": "amazon-fba-madrich", "keyword": "אמזון FBA", "category": "איקומרס ומוצרים", "angle": "מה זה FBA, עלויות שצריך לחשב, מתי זה משתלם"},
-    {"slug": "pirsum-be-amazon-ppc", "keyword": "פרסום באמזון", "category": "איקומרס ומוצרים", "angle": "PPC באמזון למתחילים: ACoS, TACoS, מבנה קמפיינים, טעויות נפוצות"},
-    {"slug": "acos-tacos-hesber", "keyword": "ACoS מה זה", "category": "איקומרס ומוצרים", "angle": "ACoS מול TACoS ונקודת איזון: איך מחשבים ומתי לעצור"},
-    {"slug": "chanut-shopify", "keyword": "חנות שופיפיי", "category": "איקומרס ומוצרים", "angle": "פתיחת חנות Shopify לעסק ישראלי: מה חשוב ומה מיותר בהתחלה"},
-    {"slug": "amazon-mul-shopify", "keyword": "אמזון או חנות אינטרנטית", "category": "איקומרס ומוצרים", "angle": "אמזון מול אתר עצמאי: טבלת השוואה ומתי עושים את שניהם"},
-    {"slug": "tamchur-mutzarim", "keyword": "תמחור מוצרים", "category": "איקומרס ומוצרים", "angle": "איך מתמחרים מוצר: עלויות, מרווח, מחיר פסיכולוגי, ניסויי מחיר"},
-    {"slug": "chishuv-revach-golmi", "keyword": "חישוב רווח גולמי", "category": "עסקים קטנים", "angle": "רווח גולמי, תרומה ורווח נקי בעסק מוצרים, עם טבלה"},
-    {"slug": "tazrim-leesek-katan", "keyword": "תזרים מזומנים לעסק קטן", "category": "עסקים קטנים", "angle": "איך בונים תזרים מזומנים פשוט ומונעים חנק במלאי"},
-    {"slug": "nihul-melai", "keyword": "ניהול מלאי", "category": "איקומרס ומוצרים", "angle": "ניהול מלאי לעסק מוצרים: נקודת הזמנה, מלאי ביטחון, עונתיות"},
-    {"slug": "yeutz-shivuki-leasakim", "keyword": "ייעוץ שיווקי לעסקים", "category": "ייעוץ עסקי", "angle": "ייעוץ שיווקי מול ייעוץ עסקי: מה ההבדל ומה צריך קודם"},
-    {"slug": "astrategiyat-shivuk-digitali", "keyword": "אסטרטגיית שיווק דיגיטלי", "category": "אסטרטגיה", "angle": "אסטרטגיית שיווק דיגיטלי לעסק קטן בתקציב מוגבל"},
-    {"slug": "hagdalat-mechirot", "keyword": "הגדלת מכירות", "category": "ייעוץ עסקי", "angle": "10 מנופים להגדלת מכירות שלא מתחילים בעוד פרסום"},
-    {"slug": "esek-lo-meruvach", "keyword": "עסק לא רווחי", "category": "ייעוץ עסקי", "angle": "העסק מוכר אבל לא מרוויח: אבחון ב-5 שאלות"},
-    {"slug": "esek-bemashber", "keyword": "עסק במשבר", "category": "ייעוץ עסקי", "angle": "מה עושים כשעסק בקשיים: צעדים ראשונים, מתי לפנות ליועץ ומתי לעו\"ד/רו\"ח"},
-    {"slug": "tzmichat-esek", "keyword": "צמיחה עסקית", "category": "אסטרטגיה", "angle": "צמיחה עסקית: מתי להתרחב, ערוצים חדשים, שווקים חדשים"},
-    {"slug": "knisa-leshuk-bein-leumi", "keyword": "כניסה לשוק בינלאומי", "category": "אסטרטגיה", "angle": "עסק ישראלי שרוצה למכור בחו\"ל: מרקטפלייסים, לוגיסטיקה, שפה"},
-    {"slug": "mechira-be-europa-amazon", "keyword": "מכירה באמזון אירופה", "category": "איקומרס ומוצרים", "angle": "הרחבה לאמזון אירופה ובריטניה: מה שונה מארה\"ב (מע\"מ באופן כללי, הפניה לרו\"ח)"},
-    {"slug": "mitug-leesek-katan", "keyword": "מיתוג לעסק קטן", "category": "עסקים קטנים", "angle": "מיתוג שעובד למכירות: שם, הבטחה, עיצוב אריזה, עקביות"},
-    {"slug": "brand-mutzarim", "keyword": "בניית מותג מוצרים", "category": "איקומרס ומוצרים", "angle": "ממוצר בודד למותג: ליין מוצרים, ביקורות, לקוחות חוזרים"},
-    {"slug": "chat-gpt-leasakim", "keyword": "ChatGPT לעסקים", "category": "AI לעסקים", "angle": "שימושים מעשיים ב-ChatGPT ו-Claude לבעלי עסקים קטנים, עם דוגמאות פרומפטים"},
-    {"slug": "automatziya-leesek", "keyword": "אוטומציה לעסקים", "category": "AI לעסקים", "angle": "אוטומציות שחוסכות שעות בשבוע לעסק קטן"},
-    {"slug": "ai-leeikomers", "keyword": "בינה מלאכותית לאיקומרס", "category": "AI לעסקים", "angle": "AI בחנות אונליין: תמונות מוצר, תיאורים, שירות לקוחות, ניתוח נתונים"},
-    {"slug": "geo-ai-search", "keyword": "קידום בבינה מלאכותית", "category": "AI לעסקים", "angle": "איך עסק מופיע בתשובות של ChatGPT ו-Gemini: GEO למתחילים"},
-    {"slug": "yoetz-iski-o-roeh-cheshbon", "keyword": "יועץ עסקי או רואה חשבון", "category": "ייעוץ עסקי", "angle": "מה רו\"ח עושה, מה יועץ עסקי עושה, ומתי צריך את שניהם"},
-    {"slug": "yoetz-iski-o-coach", "keyword": "יועץ עסקי או מאמן עסקי", "category": "ייעוץ עסקי", "angle": "ייעוץ מול אימון עסקי: טבלת השוואה ובחירה לפי מצב העסק"},
-    {"slug": "sheelot-leyoetz-iski", "keyword": "שאלות ליועץ עסקי", "category": "ייעוץ עסקי", "angle": "15 שאלות לשאול בשיחת היכרות עם יועץ עסקי"},
-    {"slug": "pgisha-rishona-yoetz", "keyword": "פגישת ייעוץ עסקי", "category": "ייעוץ עסקי", "angle": "איך מתכוננים לפגישת ייעוץ עסקי ראשונה כדי להוציא ממנה מקסימום"},
-    {"slug": "kpi-leesek-katan", "keyword": "מדדים עסקיים", "category": "עסקים קטנים", "angle": "5-7 מדדים שכל בעל עסק צריך לראות כל שבוע"},
-    {"slug": "dashboard-leesek", "keyword": "דשבורד לעסק", "category": "עסקים קטנים", "angle": "איך בונים דשבורד פשוט לעסק ומה לשים בו"},
-    {"slug": "giyus-kesef-leyazam", "keyword": "גיוס הון לעסק", "category": "יזמות", "angle": "אפשרויות מימון לעסק קטן: הון עצמי, הלוואה, משקיעים, מימון המונים (כללי, להפנות ל-gov.il)"},
-    {"slug": "mimun-hamonim-lemutzar", "keyword": "מימון המונים למוצר", "category": "יזמות", "angle": "קמפיין מימון המונים למוצר פיזי: הכנה, קהל, לוגיסטיקה אחרי"},
-    {"slug": "sapakim-mesin", "keyword": "ייבוא מסין", "category": "איקומרס ומוצרים", "angle": "עבודה עם ספקים מסין: בחירת ספק, דוגמאות, בקרת איכות, תשלום (כללי)"},
-    {"slug": "tmunot-mutzar", "keyword": "צילום מוצרים", "category": "איקומרס ומוצרים", "angle": "תמונות מוצר שמוכרות: סט התמונות לאמזון ולאתר"},
-    {"slug": "dfei-mutzar-shemocrim", "keyword": "דף מוצר", "category": "איקומרס ומוצרים", "angle": "איך כותבים דף מוצר שממיר: כותרת, בולטים, תמונות, ביקורות"},
-    {"slug": "bikorot-lakochot", "keyword": "ביקורות לקוחות", "category": "איקומרס ומוצרים", "angle": "איך משיגים ביקורות בצורה כשרה ומה לעשות עם ביקורת שלילית"},
-    {"slug": "lakochot-chozrim", "keyword": "שימור לקוחות", "category": "עסקים קטנים", "angle": "שימור לקוחות ולקוחות חוזרים: אימייל, תוכנית נאמנות, שירות"},
-    {"slug": "email-marketing-leesek", "keyword": "דיוור לעסקים", "category": "עסקים קטנים", "angle": "דיוור אימייל לעסק קטן: רשימה, 3 אוטומציות חובה, תדירות"},
-    {"slug": "maavar-mesachir-lebaal-esek", "keyword": "מעבר משכיר לעצמאי", "category": "יזמות", "angle": "מעבר משכיר לעצמאי: כסף בצד, לקוחות ראשונים, פסיכולוגיה"},
-    {"slug": "esek-mehabayit", "keyword": "עסק מהבית", "category": "עסקים קטנים", "angle": "רעיונות ומודלים לעסק מהבית, עם דגש על מוצרים ודיגיטל"},
-    {"slug": "hachlatot-iskiot-batnatunim", "keyword": "קבלת החלטות עסקיות", "category": "אסטרטגיה", "angle": "איך מקבלים החלטות עסקיות על סמך נתונים ולא תחושה"},
-    {"slug": "ochnit-90-yom", "keyword": "תוכנית עבודה לעסק", "category": "אסטרטגיה", "angle": "תוכנית עבודה ל-90 יום: יעד, 3 מהלכים, מדדים שבועיים"},
-    {"slug": "gius-ovdim-rishonim", "keyword": "גיוס עובד ראשון", "category": "עסקים קטנים", "angle": "מתי לגייס עובד ראשון או פרילנסר ואיך להאציל"},
-    {"slug": "outsourcing-va", "keyword": "עוזר וירטואלי לעסק", "category": "עסקים קטנים", "angle": "עבודה עם עוזרים וירטואליים ופרילנסרים בחו\"ל: משימות, הדרכה, בקרה"},
-    {"slug": "megamot-eikomers-2027", "keyword": "מגמות איקומרס", "category": "איקומרס ומוצרים", "angle": "מגמות באיקומרס לשנה הקרובה ומה עסק קטן צריך לעשות איתן"}
+    {
+      "slug": "yeutz-iski-online",
+      "keyword": "ייעוץ עסקי אונליין",
+      "category": "ייעוץ עסקי",
+      "angle": "ייעוץ עסקי בזום מול פגישה פיזית: מתי כל אחד עובד, איך מתכוננים לפגישה"
+    },
+    {
+      "slug": "yeutz-iski-chinam",
+      "keyword": "ייעוץ עסקי חינם",
+      "category": "ייעוץ עסקי",
+      "angle": "איפה מקבלים ייעוץ עסקי בחינם או מסובסד ומה הגבולות שלו (לבדוק מעוף ומעו\"ף ב-gov.il)"
+    },
+    {
+      "slug": "yoetz-iski-lemaasik",
+      "keyword": "יועץ עסקי לעצמאים",
+      "category": "עסקים קטנים",
+      "angle": "עצמאי ראשון: מתי לקחת יועץ עסקי, ומה לבדוק לפני"
+    },
+    {
+      "slug": "osek-patur-o-murshe",
+      "keyword": "עוסק פטור או עוסק מורשה",
+      "category": "עסקים קטנים",
+      "angle": "הבדלים כלליים בין עוסק פטור, מורשה וחברה בע\"מ ושאלות להביא לרו\"ח. בלי תקרות ובלי שיעורים שלא אומתו ב-gov.il"
+    },
+    {
+      "slug": "ptichat-esek-online",
+      "keyword": "פתיחת עסק אונליין",
+      "category": "איקומרס ומוצרים",
+      "angle": "פתיחת חנות אונליין: פלטפורמה, מוצר, תשלום, משלוחים, שיווק ראשון"
+    },
+    {
+      "slug": "ma-zeh-yoetz-astrategi",
+      "keyword": "יועץ אסטרטגי",
+      "category": "אסטרטגיה",
+      "angle": "מה עושה יועץ אסטרטגי ובמה הוא שונה מיועץ עסקי"
+    },
+    {
+      "slug": "yeutz-astrategi-leasakim",
+      "keyword": "ייעוץ אסטרטגי לעסקים",
+      "category": "אסטרטגיה",
+      "angle": "תהליך ייעוץ אסטרטגי: אבחון, בחירות, תוכנית 90 יום"
+    },
+    {
+      "slug": "tochnit-iskit-dugma",
+      "keyword": "תוכנית עסקית דוגמה",
+      "category": "אסטרטגיה",
+      "angle": "מבנה תוכנית עסקית עם דוגמה לכל פרק (עסק מוצרים בדוי ומסומן כדוגמה)"
+    },
+    {
+      "slug": "tochnit-iskit-lemashkia",
+      "keyword": "תוכנית עסקית למשקיעים",
+      "category": "יזמות",
+      "angle": "מה משקיע מחפש בתוכנית עסקית ומה מפיל אותה"
+    },
+    {
+      "slug": "tochnit-iskit-lehalvaa",
+      "keyword": "תוכנית עסקית להלוואה",
+      "category": "עסקים קטנים",
+      "angle": "תוכנית עסקית לבנק או להלוואה בערבות מדינה: מה חייב להיות בה (לבדוק תנאים ב-gov.il)"
+    },
+    {
+      "slug": "livui-iski-leasakim-ktanim",
+      "keyword": "ליווי עסקי לעסקים קטנים",
+      "category": "עסקים קטנים",
+      "angle": "איך נראה ליווי עסקי חודשי לעסק קטן ומה מודדים כל חודש"
+    },
+    {
+      "slug": "bdikat-jedvat-raayon",
+      "keyword": "בדיקת היתכנות לרעיון עסקי",
+      "category": "יזמות",
+      "angle": "איך בודקים רעיון לפני שמשקיעים כסף: ביקוש, תחרות, מרווח"
+    },
+    {
+      "slug": "pituach-mutzar-chadash",
+      "keyword": "פיתוח מוצר חדש",
+      "category": "איקומרס ומוצרים",
+      "angle": "שלבי פיתוח מוצר פיזי: אב טיפוס, ספק, דוגמאות, הזמנה ראשונה"
+    },
+    {
+      "slug": "ma-limkor-be-amazon",
+      "keyword": "מה למכור באמזון",
+      "category": "איקומרס ומוצרים",
+      "angle": "איך בוחרים מוצר למכירה באמזון: ביקוש, מרווח, תחרות, החזרות"
+    },
+    {
+      "slug": "mechira-be-amazon-mi-israel",
+      "keyword": "מכירה באמזון מישראל",
+      "category": "איקומרס ומוצרים",
+      "angle": "המדריך לעסק ישראלי שרוצה למכור באמזון: חשבון, FBA, לוגיסטיקה, מסים (הפניה לרו\"ח)"
+    },
+    {
+      "slug": "amazon-fba-madrich",
+      "keyword": "אמזון FBA",
+      "category": "איקומרס ומוצרים",
+      "angle": "מה זה FBA, עלויות שצריך לחשב, מתי זה משתלם"
+    },
+    {
+      "slug": "pirsum-be-amazon-ppc",
+      "keyword": "פרסום באמזון",
+      "category": "איקומרס ומוצרים",
+      "angle": "PPC באמזון למתחילים: ACoS, TACoS, מבנה קמפיינים, טעויות נפוצות"
+    },
+    {
+      "slug": "acos-tacos-hesber",
+      "keyword": "ACoS מה זה",
+      "category": "איקומרס ומוצרים",
+      "angle": "ACoS מול TACoS ונקודת איזון: איך מחשבים ומתי לעצור"
+    },
+    {
+      "slug": "chanut-shopify",
+      "keyword": "חנות שופיפיי",
+      "category": "איקומרס ומוצרים",
+      "angle": "פתיחת חנות Shopify לעסק ישראלי: מה חשוב ומה מיותר בהתחלה"
+    },
+    {
+      "slug": "amazon-mul-shopify",
+      "keyword": "אמזון או חנות אינטרנטית",
+      "category": "איקומרס ומוצרים",
+      "angle": "אמזון מול אתר עצמאי: טבלת השוואה ומתי עושים את שניהם"
+    },
+    {
+      "slug": "tamchur-mutzarim",
+      "keyword": "תמחור מוצרים",
+      "category": "איקומרס ומוצרים",
+      "angle": "איך מתמחרים מוצר: עלויות, מרווח, מחיר פסיכולוגי, ניסויי מחיר"
+    },
+    {
+      "slug": "chishuv-revach-golmi",
+      "keyword": "חישוב רווח גולמי",
+      "category": "עסקים קטנים",
+      "angle": "רווח גולמי, תרומה ורווח נקי בעסק מוצרים, עם טבלה"
+    },
+    {
+      "slug": "tazrim-leesek-katan",
+      "keyword": "תזרים מזומנים לעסק קטן",
+      "category": "עסקים קטנים",
+      "angle": "איך בונים תזרים מזומנים פשוט ומונעים חנק במלאי"
+    },
+    {
+      "slug": "nihul-melai",
+      "keyword": "ניהול מלאי",
+      "category": "איקומרס ומוצרים",
+      "angle": "ניהול מלאי לעסק מוצרים: נקודת הזמנה, מלאי ביטחון, עונתיות"
+    },
+    {
+      "slug": "yeutz-shivuki-leasakim",
+      "keyword": "ייעוץ שיווקי לעסקים",
+      "category": "ייעוץ עסקי",
+      "angle": "ייעוץ שיווקי מול ייעוץ עסקי: מה ההבדל ומה צריך קודם"
+    },
+    {
+      "slug": "astrategiyat-shivuk-digitali",
+      "keyword": "אסטרטגיית שיווק דיגיטלי",
+      "category": "אסטרטגיה",
+      "angle": "אסטרטגיית שיווק דיגיטלי לעסק קטן בתקציב מוגבל"
+    },
+    {
+      "slug": "hagdalat-mechirot",
+      "keyword": "הגדלת מכירות",
+      "category": "ייעוץ עסקי",
+      "angle": "10 מנופים להגדלת מכירות שלא מתחילים בעוד פרסום"
+    },
+    {
+      "slug": "esek-lo-meruvach",
+      "keyword": "עסק לא רווחי",
+      "category": "ייעוץ עסקי",
+      "angle": "העסק מוכר אבל לא מרוויח: אבחון ב-5 שאלות"
+    },
+    {
+      "slug": "esek-bemashber",
+      "keyword": "עסק במשבר",
+      "category": "ייעוץ עסקי",
+      "angle": "מה עושים כשעסק בקשיים: צעדים ראשונים, מתי לפנות ליועץ ומתי לעו\"ד/רו\"ח"
+    },
+    {
+      "slug": "tzmichat-esek",
+      "keyword": "צמיחה עסקית",
+      "category": "אסטרטגיה",
+      "angle": "צמיחה עסקית: מתי להתרחב, ערוצים חדשים, שווקים חדשים"
+    },
+    {
+      "slug": "knisa-leshuk-bein-leumi",
+      "keyword": "כניסה לשוק בינלאומי",
+      "category": "אסטרטגיה",
+      "angle": "עסק ישראלי שרוצה למכור בחו\"ל: מרקטפלייסים, לוגיסטיקה, שפה"
+    },
+    {
+      "slug": "mechira-be-europa-amazon",
+      "keyword": "מכירה באמזון אירופה",
+      "category": "איקומרס ומוצרים",
+      "angle": "הרחבה לאמזון אירופה ובריטניה: מה שונה מארה\"ב (מע\"מ באופן כללי, הפניה לרו\"ח)"
+    },
+    {
+      "slug": "mitug-leesek-katan",
+      "keyword": "מיתוג לעסק קטן",
+      "category": "עסקים קטנים",
+      "angle": "מיתוג שעובד למכירות: שם, הבטחה, עיצוב אריזה, עקביות"
+    },
+    {
+      "slug": "brand-mutzarim",
+      "keyword": "בניית מותג מוצרים",
+      "category": "איקומרס ומוצרים",
+      "angle": "ממוצר בודד למותג: ליין מוצרים, ביקורות, לקוחות חוזרים"
+    },
+    {
+      "slug": "chat-gpt-leasakim",
+      "keyword": "ChatGPT לעסקים",
+      "category": "AI לעסקים",
+      "angle": "שימושים מעשיים ב-ChatGPT ו-Claude לבעלי עסקים קטנים, עם דוגמאות פרומפטים"
+    },
+    {
+      "slug": "automatziya-leesek",
+      "keyword": "אוטומציה לעסקים",
+      "category": "AI לעסקים",
+      "angle": "אוטומציות שחוסכות שעות בשבוע לעסק קטן"
+    },
+    {
+      "slug": "ai-leeikomers",
+      "keyword": "בינה מלאכותית לאיקומרס",
+      "category": "AI לעסקים",
+      "angle": "AI בחנות אונליין: תמונות מוצר, תיאורים, שירות לקוחות, ניתוח נתונים"
+    },
+    {
+      "slug": "geo-ai-search",
+      "keyword": "קידום בבינה מלאכותית",
+      "category": "AI לעסקים",
+      "angle": "איך עסק מופיע בתשובות של ChatGPT ו-Gemini: GEO למתחילים"
+    },
+    {
+      "slug": "yoetz-iski-o-roeh-cheshbon",
+      "keyword": "יועץ עסקי או רואה חשבון",
+      "category": "ייעוץ עסקי",
+      "angle": "מה רו\"ח עושה, מה יועץ עסקי עושה, ומתי צריך את שניהם"
+    },
+    {
+      "slug": "yoetz-iski-o-coach",
+      "keyword": "יועץ עסקי או מאמן עסקי",
+      "category": "ייעוץ עסקי",
+      "angle": "ייעוץ מול אימון עסקי: טבלת השוואה ובחירה לפי מצב העסק"
+    },
+    {
+      "slug": "sheelot-leyoetz-iski",
+      "keyword": "שאלות ליועץ עסקי",
+      "category": "ייעוץ עסקי",
+      "angle": "15 שאלות לשאול בשיחת היכרות עם יועץ עסקי"
+    },
+    {
+      "slug": "pgisha-rishona-yoetz",
+      "keyword": "פגישת ייעוץ עסקי",
+      "category": "ייעוץ עסקי",
+      "angle": "איך מתכוננים לפגישת ייעוץ עסקי ראשונה כדי להוציא ממנה מקסימום"
+    },
+    {
+      "slug": "kpi-leesek-katan",
+      "keyword": "מדדים עסקיים",
+      "category": "עסקים קטנים",
+      "angle": "5-7 מדדים שכל בעל עסק צריך לראות כל שבוע"
+    },
+    {
+      "slug": "dashboard-leesek",
+      "keyword": "דשבורד לעסק",
+      "category": "עסקים קטנים",
+      "angle": "איך בונים דשבורד פשוט לעסק ומה לשים בו"
+    },
+    {
+      "slug": "giyus-kesef-leyazam",
+      "keyword": "גיוס הון לעסק",
+      "category": "יזמות",
+      "angle": "אפשרויות מימון לעסק קטן: הון עצמי, הלוואה, משקיעים, מימון המונים (כללי, להפנות ל-gov.il)"
+    },
+    {
+      "slug": "mimun-hamonim-lemutzar",
+      "keyword": "מימון המונים למוצר",
+      "category": "יזמות",
+      "angle": "קמפיין מימון המונים למוצר פיזי: הכנה, קהל, לוגיסטיקה אחרי"
+    },
+    {
+      "slug": "sapakim-mesin",
+      "keyword": "ייבוא מסין",
+      "category": "איקומרס ומוצרים",
+      "angle": "עבודה עם ספקים מסין: בחירת ספק, דוגמאות, בקרת איכות, תשלום (כללי)"
+    },
+    {
+      "slug": "tmunot-mutzar",
+      "keyword": "צילום מוצרים",
+      "category": "איקומרס ומוצרים",
+      "angle": "תמונות מוצר שמוכרות: סט התמונות לאמזון ולאתר"
+    },
+    {
+      "slug": "dfei-mutzar-shemocrim",
+      "keyword": "דף מוצר",
+      "category": "איקומרס ומוצרים",
+      "angle": "איך כותבים דף מוצר שממיר: כותרת, בולטים, תמונות, ביקורות"
+    },
+    {
+      "slug": "bikorot-lakochot",
+      "keyword": "ביקורות לקוחות",
+      "category": "איקומרס ומוצרים",
+      "angle": "איך משיגים ביקורות בצורה כשרה ומה לעשות עם ביקורת שלילית"
+    },
+    {
+      "slug": "lakochot-chozrim",
+      "keyword": "שימור לקוחות",
+      "category": "עסקים קטנים",
+      "angle": "שימור לקוחות ולקוחות חוזרים: אימייל, תוכנית נאמנות, שירות"
+    },
+    {
+      "slug": "email-marketing-leesek",
+      "keyword": "דיוור לעסקים",
+      "category": "עסקים קטנים",
+      "angle": "דיוור אימייל לעסק קטן: רשימה, 3 אוטומציות חובה, תדירות"
+    },
+    {
+      "slug": "maavar-mesachir-lebaal-esek",
+      "keyword": "מעבר משכיר לעצמאי",
+      "category": "יזמות",
+      "angle": "מעבר משכיר לעצמאי: כסף בצד, לקוחות ראשונים, פסיכולוגיה"
+    },
+    {
+      "slug": "esek-mehabayit",
+      "keyword": "עסק מהבית",
+      "category": "עסקים קטנים",
+      "angle": "רעיונות ומודלים לעסק מהבית, עם דגש על מוצרים ודיגיטל"
+    },
+    {
+      "slug": "hachlatot-iskiot-batnatunim",
+      "keyword": "קבלת החלטות עסקיות",
+      "category": "אסטרטגיה",
+      "angle": "איך מקבלים החלטות עסקיות על סמך נתונים ולא תחושה"
+    },
+    {
+      "slug": "ochnit-90-yom",
+      "keyword": "תוכנית עבודה לעסק",
+      "category": "אסטרטגיה",
+      "angle": "תוכנית עבודה ל-90 יום: יעד, 3 מהלכים, מדדים שבועיים"
+    },
+    {
+      "slug": "gius-ovdim-rishonim",
+      "keyword": "גיוס עובד ראשון",
+      "category": "עסקים קטנים",
+      "angle": "מתי לגייס עובד ראשון או פרילנסר ואיך להאציל"
+    },
+    {
+      "slug": "outsourcing-va",
+      "keyword": "עוזר וירטואלי לעסק",
+      "category": "עסקים קטנים",
+      "angle": "עבודה עם עוזרים וירטואליים ופרילנסרים בחו\"ל: משימות, הדרכה, בקרה"
+    },
+    {
+      "slug": "megamot-eikomers-2027",
+      "keyword": "מגמות איקומרס",
+      "category": "איקומרס ומוצרים",
+      "angle": "מגמות באיקומרס לשנה הקרובה ומה עסק קטן צריך לעשות איתן"
+    }
   ]
 }
