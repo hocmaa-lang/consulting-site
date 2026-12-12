@@ -40,17 +40,20 @@
     const data = { 'שם': name, 'טלפון': phone, 'אימייל': v('email') || '—', 'נושא': v('need'), 'הודעה': v('msg') || '—', 'עמוד': location.href, 'הקשר': f.dataset.topic || '',
       _subject: 'ליד חדש מאתר הייעוץ העסקי — ' + v('need') + ' — ' + name, _template: 'table', _captcha: 'false' };
     if (v('email')) data._replyto = v('email');
-    let ok = true;
-    const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 9000);
-    try { await fetch(S.form, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), signal: ctl.signal }); }
-    catch (err) { if (err.name !== 'AbortError') ok = false; }
+    let ok = false;
+    const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 15000);
+    try {
+      const r = await fetch(S.form, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), signal: ctl.signal });
+      const j = await r.json().catch(() => ({}));
+      ok = r.ok && String(j.success) === 'true';
+    } catch (err) { ok = false; }
     clearTimeout(to);
     if (ok) {
       msg.innerHTML = '<b>תודה, ' + esc(name) + '!</b> הפרטים הגיעו אליי ואחזור אליכם בהקדם.';
       f.reset();
       try { window.gtag && gtag('event', 'generate_lead'); window.fbq && fbq('track', 'Lead'); } catch (_) {}
     } else {
-      msg.innerHTML = 'השליחה לא הצליחה (בדקו את החיבור). אפשר לפנות ישירות ' + (S.whatsapp ? '<a href="https://wa.me/' + S.whatsapp + '" target="_blank" rel="noopener">בוואטסאפ</a> או ' : '') + '<a href="mailto:' + esc(S.email) + '">באימייל</a>.';
+      msg.innerHTML = 'השליחה לא הושלמה. כדי שהפנייה לא תלך לאיבוד, אפשר לפנות ישירות ' + (S.whatsapp ? '<a href="https://wa.me/' + S.whatsapp + '" target="_blank" rel="noopener">בוואטסאפ</a> או ' : '') + '<a href="mailto:' + esc(S.email) + '">באימייל</a>.';
     }
     btn.disabled = false; btn.textContent = 'שלחו ואחזור אליכם';
   }));
