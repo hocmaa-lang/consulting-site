@@ -331,3 +331,13 @@ p{margin:0 0 1em}
 .mq-row img[src$=".jpg"]{filter:grayscale(1);mix-blend-mode:multiply;opacity:.75}
 .mq-row img:hover{filter:none;opacity:1}
 .mq-row img[src*="lupash"],.mq-row img[src*="comfylife"]{filter:grayscale(1);opacity:.75}
+
+/* --- 4M method + mapping-meeting offer --- */
+.sec-sub{max-width:640px;margin:12px auto 0;color:var(--mute);font-size:17px}
+.steps.method .m-tag{display:inline-block;font:700 12.5px/1 var(--sans);letter-spacing:.04em;color:var(--acc);background:var(--acc-bg);padding:6px 10px;border-radius:999px;margin-bottom:12px}
+.map-offer{margin-top:36px;display:flex;align-items:center;justify-content:space-between;gap:28px;background:var(--navy);color:#fff;border-radius:var(--r);padding:32px 36px}
+.map-offer .eyebrow{color:var(--acc2)}
+.map-offer h3{color:#fff;font-size:24px;margin:0 0 10px}
+.map-offer p{color:rgba(255,255,255,.82);margin:0;max-width:640px}
+.map-offer .btn{flex:none}
+@media(max-width:760px){.map-offer{flex-direction:column;align-items:flex-start;padding:26px 22px}}

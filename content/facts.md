@@ -17,6 +17,12 @@ Use these, verbatim in meaning. Anything not here must not be stated as fact abo
 - Positioning: business consultant whose edge is e-commerce, physical products and entrepreneurship; "a builder, not a theoretician" — methods were proven in his own accounts first.
 - Contact: office.hocmaa@ez-commerce.net · WhatsApp 052-678-9982.
 
+## Method and first meeting (set by Dvir, 12-Dec-2026)
+- Method name: **שיטת 4M** — מיפוי · מספרים · מהלכים · מדידה (M1 פגישת מיפוי → M2 אבחון במספרים → M3 תוכנית פעולה של 3-5 מהלכים → M4 ליווי ומדידה).
+- First meeting is called **פגישת מיפוי** (never "שיחת היכרות"): 30 minutes, Zoom or phone, free, no commitment.
+- Deliverable: within one business day after the meeting the client gets by email **"מפת 3 הצעדים"** — a one-page written summary: where the business stands, where money is likely leaking, and the first 3 steps Dvir would take. It is theirs even if they don't continue.
+- Every post CTA invites to a פגישת מיפוי and may mention מפת 3 הצעדים. Generic advice about "consultants" may still say שיחת/פגישת היכרות.
+
 ## Client results (permission to show granted by Dvir, 12-Dec-2026)
 - ORPAZ (Amazon US, tactical gear): ad spend cut 45% while total sales fell only 6.4% and organic sales rose 20% (July 2026).
 - ORLANDO Watches (Amazon US): record month — gross sales $190.5K → $234.2K (+23%), Oct 2026.

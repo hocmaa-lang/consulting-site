@@ -132,7 +132,7 @@ function header(cur) {
 <header class="hdr" id="top"><div class="wrap hdr-in">
   <a class="brand" href="/" aria-label="${esc(SITE.person.name)} — ייעוץ עסקי, לעמוד הבית"><span class="mono">DC</span><span class="bn"><b>${esc(SITE.person.name)}</b><small>ייעוץ עסקי · איקומרס · יזמות</small></span></a>
   <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="תפריט"><i></i><i></i><i></i></button>
-  <nav id="nav" aria-label="ראשי"><ul>${NAV.map(item).join('')}</ul><a class="btn btn-gold sm" href="/contact/">לשיחת היכרות</a></nav>
+  <nav id="nav" aria-label="ראשי"><ul>${NAV.map(item).join('')}</ul><a class="btn btn-gold sm" href="/contact/">לפגישת מיפוי</a></nav>
 </div></header>`;
 }
 function footer() {
@@ -146,7 +146,7 @@ function footer() {
   </div>
   <p class="copy">© ${new Date().getFullYear()} ${esc(SITE.person.name)} · EZ-Commerce. כל הזכויות שמורות.</p>
 </div></footer>
-${SITE.whatsapp ? `<a class="wa-fab" href="https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('היי דביר, הגעתי מהאתר ואשמח לשיחת היכרות')}" target="_blank" rel="noopener" aria-label="שיחה בוואטסאפ"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>` : ''}`;
+${SITE.whatsapp ? `<a class="wa-fab" href="https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('היי דביר, הגעתי מהאתר ואשמח לפגישת מיפוי')}" target="_blank" rel="noopener" aria-label="שיחה בוואטסאפ"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>` : ''}`;
 }
 function layout({ title, description, path: p, body, schema = [], ogType = 'website', image, extraHead = '', noindex = false }) {
   const canonical = BASE + p;
@@ -196,10 +196,10 @@ function postCard(p) {
 }
 function contactBlock(topic = '') {
   return `<section class="contact-band" id="contact"><div class="wrap contact-in">
-  <div class="contact-copy rv"><span class="eyebrow">שיחת היכרות · 30 דקות · ללא עלות</span>
+  <div class="contact-copy rv"><span class="eyebrow">פגישת מיפוי · 30 דקות · ללא עלות</span>
     <h2>בואו נבדוק אם ייעוץ עסקי יזיז אצלכם את המספרים</h2>
     <p>ספרו לי בשתי שורות איפה העסק נמצא היום ולאן אתם רוצים להגיע. אחזור אליכם אישית, בדרך כלל באותו יום עבודה.</p>
-    <ul class="ticks"><li>אבחון ראשוני של העסק, המוצר או הרעיון</li><li>כיוון פעולה ברור כבר בשיחה הראשונה</li><li>בלי התחייבות ובלי מצגות מכירה</li></ul></div>
+    <ul class="ticks"><li>מיפוי של העסק, המוצר או הרעיון: השלב הראשון בשיטת 4M</li><li>"מפת 3 הצעדים" כתובה במייל, עד יום עבודה אחרי הפגישה</li><li>בלי התחייבות ובלי מצגות מכירה</li></ul></div>
   <form class="lead rv" novalidate data-topic="${esc(topic)}">
     <div class="row2"><label>שם מלא<input name="name" autocomplete="name" required></label><label>טלפון<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label></div>
     <label>אימייל (לא חובה)<input name="email" type="email" autocomplete="email"></label>

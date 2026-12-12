@@ -50,7 +50,7 @@ Nothing else: no images, no HTML, no code blocks, no italics, no nested lists.
    `content/facts.md`. Never invent a client, a quote, a result or a number.
 7. 2-4 internal links to the service pages (list below) + 1-2 to other existing posts in
    `content/posts/` (check the folder; link only to slugs that exist).
-8. End with `## ` + a short CTA paragraph inviting a free intro call — link `/contact/`.
+8. End with `## ` + a short CTA paragraph inviting the free "פגישת מיפוי" (30 min; ends with a written one-page "מפת 3 הצעדים") — link `/contact/`.
 9. `faq`: 3-5 questions phrased as people type them (see keyword research), short standalone answers.
 10. Length: 900-1,400 words of body. `readMinutes` = words / 200, rounded.
 
@@ -75,7 +75,7 @@ Speak to the reader in plural (אתם) or neutral. Hebrew only, English only for
 - `/services/ecommerce/` — ייעוץ עסקי לאיקומרס ולמותגי מוצרים (Amazon, Shopify)
 - `/services/product-entrepreneurs/` — ליווי יזמים: מרעיון למוצר
 - `/services/strategy/` — ייעוץ אסטרטגי ותוכנית עסקית
-- `/about/` — אודות דביר · `/clients/` — לקוחות · `/contact/` — שיחת היכרות
+- `/about/` — אודות דביר · `/clients/` — לקוחות · `/contact/` — פגישת מיפוי
 
 ## Before saving
 Run `node build.js && node tools/verify.js`. Fix anything it reports. Do not push a red build.
