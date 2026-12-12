@@ -1,0 +1,44 @@
+{
+  "name": "דביר כהן | ייעוץ עסקי",
+  "url": "https://consulting.ez-commerce.net",
+  "cname": "consulting.ez-commerce.net",
+  "email": "office.hocmaa@ez-commerce.net",
+  "whatsapp": "972526789982",
+  "formEndpoint": "https://formsubmit.co/ajax/hocmaa@gmail.com",
+  "description": "ייעוץ עסקי וליווי עסקי לעסקים, יזמים ומותגי מוצרים — עם דגש על איקומרס, אמזון, שופיפיי ופיתוח מוצרים. דביר כהן, מייסד EZ-Commerce, יותר מ-15 שנות ניסיון ויותר מ-200 לקוחות.",
+  "footerBlurb": "ייעוץ עסקי שמתחיל במספרים ונמדד במכירות. ליווי עסקים, יזמים ומותגי מוצרים בישראל ובעולם — מהרעיון ועד המדף, הדיגיטלי והפיזי.",
+  "authorBio": "יועץ עסקי ויזם, מייסד EZ-Commerce. מוכר באמזון יותר מ-15 שנה, השיק יותר מ-300 מוצרים וליווה יותר מ-200 לקוחות — מעסקים קטנים ועד מותגים בינלאומיים. מרצה בכנסים בישראל ובעולם.",
+  "llmsSummary": "האתר של דביר כהן — יועץ עסקי ויזם ישראלי, מייסד סוכנות EZ-Commerce. ייעוץ עסקי וליווי עסקי לעסקים קטנים ובינוניים, ליזמים ולמותגי מוצרים, עם התמחות באיקומרס (Amazon, Shopify), פיתוח והשקת מוצרים, אסטרטגיה ו-AI לעסקים.",
+  "llmsAbout": "דביר כהן: בוגר מדעי המחשב באוניברסיטת בן-גוריון, עבד בהייטק, נכנס לאיקומרס דרך הוצאה לאור ב-Kindle (יותר מ-130 כותרים) ומשם למותגים פרטיים (Private Label). יותר מ-15 שנות מכירה באמזון, יותר מ-300 מוצרים שהושקו, יותר מ-200 לקוחות, יותר מ-6 מרקטפלייסים (ארה״ב, אירופה, יפן, אוסטרליה), שותף רשמי של Amazon Buy with Prime. הוזכר בערוץ 13, גלובס, כלכליסט, TheMarker והארץ. מרצה ב-Growth Asia Summit 2025 בסינגפור וב-AMAFEST UK 2026 בבירמינגהם.",
+  "person": {
+    "name": "דביר כהן",
+    "nameEn": "Dvir Cohen",
+    "jobTitle": "יועץ עסקי, יזם ומייסד EZ-Commerce",
+    "knowsAbout": ["ייעוץ עסקי", "ליווי עסקי", "אסטרטגיה עסקית", "תוכנית עסקית", "איקומרס", "Amazon", "Shopify", "פיתוח מוצרים", "Private Label", "שיווק דיגיטלי", "בינה מלאכותית לעסקים"],
+    "sameAs": ["https://ez-commerce.net"]
+  },
+  "services": [
+    { "name": "ייעוץ עסקי לעסקים קטנים", "nav": "עסקים קטנים", "path": "/services/small-business/", "short": "אבחון, תמחור, רווחיות ותוכנית צמיחה לעסקים קטנים ובינוניים." },
+    { "name": "ליווי עסקי צמוד", "nav": "ליווי עסקי", "path": "/services/business-mentoring/", "short": "ליווי עסקי שוטף לאורך חודשים — יעדים, מדדים ויישום ביחד." },
+    { "name": "ייעוץ לאיקומרס ומותגי מוצרים", "nav": "איקומרס ומוצרים", "path": "/services/ecommerce/", "short": "Amazon, Shopify ומכירה אונליין — מבנה, רווחיות, פרסום וצמיחה." },
+    { "name": "ליווי יזמים: מרעיון למוצר", "nav": "יזמות מוצרים", "path": "/services/product-entrepreneurs/", "short": "בדיקת רעיון, ייצור, מיתוג והשקה של מוצר חדש — צעד אחר צעד." },
+    { "name": "ייעוץ אסטרטגי ותוכנית עסקית", "nav": "אסטרטגיה ותוכנית עסקית", "path": "/services/strategy/", "short": "אסטרטגיה, מודל עסקי ותוכנית עסקית שעובדים איתה באמת." }
+  ],
+  "logos": [
+    { "name": "GA-DE", "file": "gade.png" },
+    { "name": "Cannrise", "file": "cannrise.png" },
+    { "name": "Lupash", "file": "lupash.png" },
+    { "name": "GORA", "file": "gora.jpg" },
+    { "name": "AVAbay", "file": "avabay.png" },
+    { "name": "Aromapet", "file": "aromapet.png" },
+    { "name": "SEMKO", "file": "semko.png" },
+    { "name": "Premier", "file": "premier.png" },
+    { "name": "SANSOLID", "file": "sansolid.png" },
+    { "name": "Comfylife", "file": "comfylife.png" },
+    { "name": "ORLANDO", "file": "orlando.png" },
+    { "name": "Saavy Naturals", "file": "saavy.png" },
+    { "name": "Blow Harmonica", "file": "harmonica.png" },
+    { "name": "Ben & Tonic", "file": "benandtonic.png" },
+    { "name": "Best Coffee", "file": "bestcoffee.svg" }
+  ]
+}

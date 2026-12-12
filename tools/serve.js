@@ -1,0 +1,3 @@
+const http=require('http'),fs=require('fs'),path=require('path');const R=path.join(__dirname,'..','docs');
+const T={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'application/javascript','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.xml':'application/xml','.txt':'text/plain; charset=utf-8'};
+http.createServer((q,s)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(R,p);fs.readFile(f,(e,d)=>{if(e){s.writeHead(404);return s.end(fs.readFileSync(path.join(R,'404.html')))}s.writeHead(200,{'Content-Type':T[path.extname(f)]||'application/octet-stream'});s.end(d)})}).listen(+process.argv[2]||8787);
