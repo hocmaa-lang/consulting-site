@@ -38,7 +38,6 @@
     { "name": "ORLANDO", "file": "orlando.png" },
     { "name": "Saavy Naturals", "file": "saavy.png" },
     { "name": "Blow Harmonica", "file": "harmonica.png" },
-    { "name": "Ben & Tonic", "file": "benandtonic.png" },
-    { "name": "Best Coffee", "file": "bestcoffee.svg" }
+    { "name": "Ben & Tonic", "file": "benandtonic.png" }
   ]
 }

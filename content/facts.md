@@ -20,7 +20,7 @@ Use these, verbatim in meaning. Anything not here must not be stated as fact abo
 ## Client results (permission to show granted by Dvir, 12-Dec-2026)
 - ORPAZ (Amazon US, tactical gear): ad spend cut 45% while total sales fell only 6.4% and organic sales rose 20% (July 2026).
 - ORLANDO Watches (Amazon US): record month — gross sales $190.5K → $234.2K (+23%), Oct 2026.
-- Best Coffee & Tea / Senseo pods (Amazon US, via distributor PeleTrade): year over year revenue $1.475M → $1.618M (+9.6%), profit +10.3% — driven mainly by pricing strategy.
+- GORA Coffee (Ethiopian single-origin whole bean, Amazon US + own Shopify store): scope only, NO sales figures — 30-day data-based plan, found a money-losing keyword in Amazon PPC, listing fixes and removal of unverified claims, Shopify store, Meta + Google Ads launch.
 - Evoluent (ergonomic vertical mice, Amazon US + Walmart): like-for-like TACoS 7.22% → 5.95%.
 - Three anonymous brands managed ~1 year (kitchen, toys, cosmetics): kitchen +78% daily sales, daily profit $818 → $1,724; toys +60% sales; cosmetics +41% sales (Jul→Oct); $793,343 combined sales. Must stay anonymous.
 - Toy-brand mentees ("צעצוע בקליק", private founders): quarterly sales reports ranging $41K–$536K. Anonymous.
@@ -29,4 +29,5 @@ Use these, verbatim in meaning. Anything not here must not be stated as fact abo
 
 ## Never
 - Never mention LATI TOYS, Ruthie From Boca, M19, or any competitor agency.
+- Never mention Best Coffee & Tea, Senseo or PeleTrade (removed from the site at Dvir's request, 12-Dec-2026).
 - Never publish Dvir's prices. Never invent testimonials or quotes.
