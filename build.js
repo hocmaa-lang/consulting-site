@@ -172,7 +172,7 @@ function layout({ title, description, path: p, body, schema = [], ogType = 'webs
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.name)} — בלוג" href="${BASE}/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v=${BUILD_ID}">
 ${extraHead}${ld(schema)}
 </head>
@@ -214,7 +214,7 @@ function contactBlock(topic = '') {
 </div></section>`;
 }
 function logosStrip() {
-  return `<div class="logos" aria-label="חלק מהמותגים שליוויתי"><div class="mq">${[0, 1].map(k => `<div class="mq-row"${k ? ' aria-hidden="true"' : ''}>${SITE.logos.map(l => `<img src="/assets/img/logos/${l.file}" alt="${k ? '' : esc(l.name)}" loading="lazy" width="140" height="56">`).join('')}</div>`).join('')}</div></div>`;
+  return `<div class="logos" aria-label="חלק מהמותגים שליוויתי"><div class="mq">${[0, 1].map(k => `<div class="mq-row"${k ? ' aria-hidden="true"' : ''}>${SITE.logos.map(l => `<img src="/assets/img/logos/${l.file}" alt="${k ? '' : esc(l.name)}" loading="eager" width="140" height="56">`).join('')}</div>`).join('')}</div></div>`;
 }
 
 /* ---------- build ---------- */
